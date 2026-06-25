@@ -3,7 +3,7 @@ title: ProVerbs Law Privacy Platform
 emoji: 📈
 colorFrom: pink
 colorTo: pink
-sdk: static
+sdk: gradio
 pinned: false
 license: unlicense
 short_description: lawful / legal
